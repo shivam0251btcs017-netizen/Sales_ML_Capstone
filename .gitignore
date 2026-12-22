@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.streamlit/secrets.toml
+models/*.joblib
+models/runs/
+models/training_metadata.json
+reports/*.csv
+.github/modernize/
